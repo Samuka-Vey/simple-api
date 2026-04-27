@@ -44,7 +44,8 @@ npm install
 Crie um arquivo `.env` na raiz do projeto e adicione a string de conexão do
 MongoDB:
 
-```MONGODB_URL=mongodb://localhost:27017/seu_banco_de_dados
+```
+MONGODB_URL=mongodb://seu_banco_de_dados
 
 ```
 
